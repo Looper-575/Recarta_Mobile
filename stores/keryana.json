@@ -3,7 +3,7 @@
     "slug": "keryana-store",
     "scheme": "keryana",
     "website": "https://keryanastore.com/",
-    "apiUrl": "https://keryanastore.com/v1",
+    "apiUrl": "https://keryanastore.com/api/v1",
     "iosBundleId": "pk.recarta.com",
     "androidPackage": "pk.recarta.com",
     "primaryColor": "#4CAF50",
